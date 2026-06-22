@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arkanoid</title>
+  </head>
+  <body>
+    <h1>Arkanoid</h1>
+    <div class="hud">
+      <div><span class="label">Score</span><span id="score">0</span></div>
+      <div><span class="label">Lives</span><span id="lives">♥♥♥</span></div>
+    </div>
+    <div class="stage">
+      <canvas id="game" width="800" height="600"></canvas>
+      <div id="message" class="message">Press Space or click to launch</div>
+    </div>
+    <div class="legend">
+      <span class="bonus">Bonus +100</span>
+      <span class="expand">Wider paddle</span>
+      <span class="life">Extra life</span>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
